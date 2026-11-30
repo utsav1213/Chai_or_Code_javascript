@@ -1,3 +1,9 @@
+
+// A function is a block of reusable code that performs a particular task.
+
+// Instead of writing the same code again and again, you write it once inside a function and call it whenever you need it.
+
+
 function sayMyName() {
   console.log("H");
   console.log("I");
